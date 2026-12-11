@@ -1,0 +1,11 @@
+## **Difference-Objects-Classes**
+
+### *Understanding the Differences Between Objects and Classes in Java*
+
+In object-oriented programming, classes and objects are components that work together, enabling a programmer to organize, run, and reuse code in a Java application. Though they rely on each other, they perform different roles in program development.&nbsp;A class is a plan that sets out what an object is and what it does. Variables in a class are used to define attributes, and methods in it are used to define actions. When a programmer defines a class, it doesn't mean an instance of that class exists yet. A class is the base that a programmer uses to make an object.
+
+An object, in contrast, is a single instance of a class that has its own identity plus its own state. Multiple objects can come from the same class. But the values of their attributes often differ. Because of this difference, a programmer can write one class and use it to make many separate objects.
+
+To show how this works, I made a Java project named Difference-Objects-Classes, in which I used sound meditation frequencies for the examples. In this project, there's a SoundFrequency class that has 4 attributes: name, frequency, duration, and instrument. It also has two methods. One method shows the details of each object, and the other method starts a meditation session.
+
+In the Main class, I created 3 SoundFrequency objects representing different frequencies, instruments, and session lengths. Those objects share the same definition of structure and behavior, but each holds its own set of values.&nbsp;This demonstration clearly shows how a class is different from an object. What an object must hold and what it can do are established in the SoundFrequency class. But the created objects are actual instances of that information. Instead of defining a separate class for each frequency, a programmer uses one class to make many objects. Through this approach, it is evident that object-oriented programming keeps code from repeating plus makes systems easier to arrange, change, and expand.
